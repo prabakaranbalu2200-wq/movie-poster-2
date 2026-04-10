@@ -1,0 +1,36 @@
+.bg-container{
+  background-image: url('https://res.cloudinary.com/dxejj0dhb/image/upload/v1774677607/Image_2_mrlxui.png');
+  height: 100vh;
+  padding: 40px;
+  padding-left: 100px;
+}
+.list{
+  list-style-type: none;
+  color: white;
+  font-family: 'roboto';
+  padding-left: 30px;
+}
+.icon{
+  color: white;
+  margin-left: 40px;
+}
+.heading{
+  padding-top:80px ;
+  color:white;
+  font-size: 40px;
+}
+.paragraph{
+  color: white;
+}
+.but{
+  border-radius: 5px;
+}
+.bg1{
+  background-color: black;
+  height: 100vh;
+  padding: 40px;
+}
+.paragraph1{
+  color: white;
+  padding-left: 60px;
+}
